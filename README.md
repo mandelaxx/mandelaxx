@@ -56,6 +56,7 @@
 ![ONT](https://img.shields.io/badge/ONT-ONU_Provisioning-155e75?style=flat-square)
 ![GenieACS](https://img.shields.io/badge/GenieACS-TR--069-7c2d12?style=flat-square)
 ![FTTH](https://img.shields.io/badge/FTTH-Desain_Jaringan-14532d?style=flat-square)
+![NAP](https://img.shields.io/badge/NAP-Network_Access_Point-dc2626?style=flat-square)
 ![WiFi](https://img.shields.io/badge/WiFi-Access_Point-1d4ed8?style=flat-square)
 ![CCTV](https://img.shields.io/badge/CCTV-Port_Forwarding-374151?style=flat-square)
 
