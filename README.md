@@ -48,6 +48,7 @@
 ![Firewall](https://img.shields.io/badge/Firewall-Mangle%2FNAT-334155?style=flat-square)
 ![VPN](https://img.shields.io/badge/VPN-L2TP%2FWireGuard%2FPPTP-0369a1?style=flat-square)
 ![VLAN](https://img.shields.io/badge/VLAN-Trunk%2FAccess-6d28d9?style=flat-square)
+![NAP](https://img.shields.io/badge/NAP-Network_Access_Provider-dc2626?style=flat-square)
 ![BGP](https://img.shields.io/badge/BGP-Routing-9a3412?style=flat-square)
 ![OSPF](https://img.shields.io/badge/OSPF-Routing-166534?style=flat-square)
 
@@ -56,7 +57,6 @@
 ![ONT](https://img.shields.io/badge/ONT-ONU_Provisioning-155e75?style=flat-square)
 ![GenieACS](https://img.shields.io/badge/GenieACS-TR--069-7c2d12?style=flat-square)
 ![FTTH](https://img.shields.io/badge/FTTH-Desain_Jaringan-14532d?style=flat-square)
-![NAP](https://img.shields.io/badge/NAP-Network_Access_Point-dc2626?style=flat-square)
 ![WiFi](https://img.shields.io/badge/WiFi-Access_Point-1d4ed8?style=flat-square)
 ![CCTV](https://img.shields.io/badge/CCTV-Port_Forwarding-374151?style=flat-square)
 
