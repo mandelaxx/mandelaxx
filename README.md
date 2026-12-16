@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,50:dc2626,100:7f1d1d&height=200&section=header&text=Muhammad%20Mandela&fontSize=52&fontColor=7f1d1d&fontAlignY=38&desc=settingmikrotikindonesia.com%20%C2%B7%20MikroTik%20%26%20Remote%20Network%20Setup&descAlignY=58&descSize=16" width="100%"/>
+# 🔴⚪ Muhammad Mandela
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=DC2626&center=true&vCenter=true&width=720&lines=Jasa+Setting+MikroTik+%26+Jaringan+Remote;ISP+%C2%B7+RT%2FRW+Net+%C2%B7+Hotspot+%C2%B7+PPPoE;Garansi+30+hari+%C2%B7+Coba+dulu+24+jam+tanpa+DP)](https://settingmikrotikindonesia.com)
+### settingmikrotikindonesia.com · MikroTik & Remote Network Setup
+
+**Jasa Setting MikroTik & Jaringan Remote — ISP · RT/RW Net · Hotspot · PPPoE**
 
 <a href="https://wa.me/6285156228106?text=Halo%2C%20saya%20mau%20order%20jasa%20setting%20MikroTik%20dari%20settingmikrotikindonesia.com">
 <img src="https://img.shields.io/badge/%F0%9F%92%AC_Chat_WhatsApp-Order_Jasa_Setting_MikroTik-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Chat WhatsApp"/>
@@ -72,7 +74,7 @@ Praktisi jaringan ISP, RT/RW Net, hotspot, PPPoE, load balancing, dan troublesho
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffffff,50:dc2626,100:7f1d1d&height=120&section=footer" width="100%"/>
+
 
 **Muhammad Mandela** — [settingmikrotikindonesia.com](https://settingmikrotikindonesia.com)
 
